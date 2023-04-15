@@ -1,5 +1,6 @@
-Miembros de equipo
-CapacIT (Grupo n°62 - 2022)
+#Miembros de equipo (año 2023)
+
+##Proyecto Final : CapacIT (Grupo n°62 - año 2022)
 
 *Jorge Nicolas Ramos
 Comisión 5 
