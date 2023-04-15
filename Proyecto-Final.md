@@ -1,12 +1,12 @@
-#Este proyecto tiene como objetivo la creación de un sitio Web completo
- (SPA con Angular, consumo de API y POO con Django-Python
+ # Este proyecto tiene como objetivo la creación de un sitio Web completo
+   (SPA con Angular, consumo de API y POO con Django-Python
 
  - Sprint 0
    Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023
    
    Se solicita incorporar un módulo de e-commerce para comercializar sus productos y/o servicios online.
 
-  - ANÁLISIS
+   ANÁLISIS
   * Definir requerimientos para el nuevo módulo a desarrollar e-commerce (colocarlos en el Product Backlog del Project), a su vez revisar si han 
     cumplimentado todos los requerimientos previos, realizando mejoras del mismo
   * Plantear Historias de Usuarios y Tareas dependientes de las US para incorporarlas en el repositorio remoto GitHub. (Issues y Milestones) - Tener en 
