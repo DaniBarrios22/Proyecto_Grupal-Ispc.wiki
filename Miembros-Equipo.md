@@ -1,10 +1,10 @@
 Miembros de equipo
 CapacIT (Grupo n°62 - 2022)
 
-* Nico Ramos🤓
+*Nico Ramos🤓
 Comisión 5 
-email: jnicolas.ramos10@gmail.com
-Github: https://github.com/jnramos24
+- email: jnicolas.ramos10@gmail.com
+- Github: https://github.com/jnramos24
 
 *Daniela Andrea Barrios
 Comisión 3 
