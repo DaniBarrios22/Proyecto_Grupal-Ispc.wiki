@@ -1,42 +1,42 @@
 Miembros de equipo
 CapacIT (Grupo n°62 - 2022)
 
-*Nico Ramos🤓
+*Jorge Nicolas Ramos
 Comisión 5 
 - email: jnicolas.ramos10@gmail.com
 - Github: https://github.com/jnramos24
 
 *Daniela Andrea Barrios
 Comisión 3 
-dani_bj1@hotmail.com
-https://github.com/DaniBarrios22
+- dani_bj1@hotmail.com
+- https://github.com/DaniBarrios22
 
 *Gabriela Aguilera
 Comisión 5 
-email: gaby_ag@live.com.ar
-github.com/gaby720981
+- email: gaby_ag@live.com.ar
+- github.com/gaby720981
 
 *Edith del Valle Moyano:
 Comisión 4 
-email: moyanoe357@gmail.com 
-https://github.com/EdithMoyano
+- email: moyanoe357@gmail.com 
+- https://github.com/EdithMoyano
 
 *Belen Cacciamani
 Comisión 4
-email:cacciamanibelen@gmail.com
-https://github.com/Belucacciamani
+- email:cacciamanibelen@gmail.com
+- https://github.com/Belucacciamani
 
 *Martin Conrado Bruscke
 Comisión 5
-email: martinbruscke77@gmail.com
-https://github.com/brumar77
+- email: martinbruscke77@gmail.com
+- https://github.com/brumar77
 
 *Luca Cantú
 Comisión 5
-email:cantuluca97@gmail.com 
-https://github.com/lucantu97
+- email:cantuluca97@gmail.com 
+- https://github.com/lucantu97
 
 *Joana Antonella Silva Bayon
 Comisión 5
-antonellabayon93@gmail.com
-https://github.com/AntonellaBayon
+- antonellabayon93@gmail.com
+- https://github.com/AntonellaBayon
