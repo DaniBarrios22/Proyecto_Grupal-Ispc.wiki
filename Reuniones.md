@@ -1,7 +1,19 @@
-** Meet 15/04/2023, 10 am.
+** Meet 1 :  Sábado 15/04/2023, 10 am.
   
-Día sábado 15/04/2023 nos reunimos a través de Meet, para conocernos los miembros de grupo, que formamos siguiendo 4 miembros del proyecto anterior y nuevos integrantes. Se conversó sobre el proyecto que habíamos realizado grupo previo y se acordó continuar el mismo proyecto. 
+Día sábado 15/04/2023, 10 am nos reunimos a través de Meet, para conocernos todos los miembros de grupo, que formamos para trabajar este proyecto en 1er cuatrimestre de 2023.
+El grupo quedó conformado por 4 miembros que siguen del proyecto anterior y 4 nuevos integrantes.
+Se conversó sobre el proyecto que se había realizado en 2022 y se acordó continuar el mismo proyecto- 
  
-- Se acordó que nuestro Scrum Master será Nico Ramos.
+- Se acordó rol Scrum Master:  Nico Ramos.
 
-- Se revisó lo soilicitado en Sprint 0
+- Se hizo lectura de lo solicitado en Sprint 0 y se acordó ir trabajando en los puntos solicitados.
+
+- Se creó el project en Github.
+
+- Se avisan novedades/incovenientes a través de grupo de WhastApp para entre todos ayudarnos a solucionar y avanzar.
+
+
+
+** Meet 2 : 
+
+** Meet 3 : 
