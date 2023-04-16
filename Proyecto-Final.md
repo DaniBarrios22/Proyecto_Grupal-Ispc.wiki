@@ -1,4 +1,6 @@
- # Este proyecto tiene como objetivo la creación de un sitio Web completo
+ # Proyecto final e-commerce - trabajo Integrador
+
+Este proyecto tiene como objetivo la creación de un sitio Web completo
    (SPA con Angular, consumo de API y POO con Django-Python
 
  - Sprint 0
