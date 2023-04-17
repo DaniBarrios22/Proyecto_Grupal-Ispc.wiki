@@ -9,8 +9,8 @@
 
 *Daniela Andrea Barrios
 - Comisión 3 
-- dani_bj1@hotmail.com  
-- https://github.com/DaniBarrios22
+- email: dani_bj1@hotmail.com  
+- Github: https://github.com/DaniBarrios22
 
 *Gabriela Aguilera
 - Comisión 5 
