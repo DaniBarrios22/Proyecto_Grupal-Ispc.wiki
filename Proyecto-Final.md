@@ -12,7 +12,8 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
   A lo largo del cuatrimestre vamos a ir planteando entregas parciales de los avances del proyecto que van a desarrollar en el transcurso de esta 
   tecnicatura.
 
- - Idea de Negocio / Requerimientos
+ - Idea de Negocio / Requerimientos:
+
   Desarrollarán un sitio de comercio electrónico (e-commerce) con la idea de realizar compras y ventas de los productos, servicios y/o suscripciones que 
   se ofrezcan. El e-commerce puede ser de un rubro específico o de varios rubros, por ejemplo, bicicletería, farmacia o supermercado, como también puede 
   ser del tipo Mercado Libre o Amazon que son polirubro.
