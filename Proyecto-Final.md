@@ -26,7 +26,7 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
 
 # SPRINT:
 
- - Sprint 0
+ ## Sprint 0
    Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023
    
    Se solicita incorporar un módulo de e-commerce para comercializar sus productos y/o servicios online.
