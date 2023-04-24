@@ -14,6 +14,9 @@ Se conversó sobre el proyecto que se había realizado en 2022 y se acordó cont
 
 
 
-** Meet 2 : 
+
+** Meet 2 :  Sábado 29/04/2023, 10 am.
+
+
 
 ** Meet 3 : 
