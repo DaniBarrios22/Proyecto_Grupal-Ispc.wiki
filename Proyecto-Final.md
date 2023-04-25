@@ -37,3 +37,24 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
   * Plantear Historias de Usuarios y Tareas dependientes de las US para incorporarlas en el repositorio remoto GitHub. (Issues y Milestones) - Tener en 
     cuenta la redacción adecuada para las US y nomenclatura, ej “#US01 Como usuario quiero ingresar al carrito para poder comprar”  
   * Definir tareas dentro de las Historias de Usuario (GITHUB) ej dentro de las ISSUES  #TK01 revisar IEEE830.
+
+ ## Sprint 1
+   Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
+
+   Punto inicial de Implementación FRONTEND
+
+  * Convertir los archivos .html del proyecto previo, en una SPA en Angular con módulos (Layouts/Shared y Pages son un ejemplo) con sus components 
+    correspondientes. (HOME, REGISTRO, LOGIN, DASHBOARD)
+
+  * Crear módulos y componentes para la tienda virtual o ecommerce. (PRODUCTO o SERVICIOS, PRODUCTO INDIVIDUAL, COMPRA).
+
+  * Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
+
+   Diseño del BACKEND
+
+  * Subir en la carpeta documentación las tablas actualizadas de la base de datos: 
+
+   **  Diseño conceptual al que ya hemos visto como DER: Diagrama Entidad-Relación.
+   **  Diseño Lógico que consta de la Normalización y el Modelo Relacional.
+   **  Diseño Físico que es el script legible de la DB en MySQL.
+   **  Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO
