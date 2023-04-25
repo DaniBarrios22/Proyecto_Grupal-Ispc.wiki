@@ -54,7 +54,7 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
 
   * Subir en la carpeta documentación las tablas actualizadas de la base de datos: 
 
-   **  Diseño conceptual al que ya hemos visto como DER: Diagrama Entidad-Relación.
-   **  Diseño Lógico que consta de la Normalización y el Modelo Relacional.
-   **  Diseño Físico que es el script legible de la DB en MySQL.
-   **  Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO
+   - Diseño conceptual al que ya hemos visto como DER: Diagrama Entidad-Relación.
+   - Diseño Lógico que consta de la Normalización y el Modelo Relacional.
+   - Diseño Físico que es el script legible de la DB en MySQL.
+   - Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO
