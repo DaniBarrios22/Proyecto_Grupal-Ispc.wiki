@@ -52,7 +52,7 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
 
    Diseño del BACKEND
 
-  * Subir en la carpeta documentación las tablas actualizadas de la base de datos: 
+     Subir en la carpeta documentación las tablas actualizadas de la base de datos: 
 
    - Diseño conceptual al que ya hemos visto como DER: Diagrama Entidad-Relación.
    - Diseño Lógico que consta de la Normalización y el Modelo Relacional.
