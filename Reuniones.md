@@ -17,6 +17,11 @@ Se conversó sobre el proyecto que se había realizado en 2022 y se acordó cont
 
 ** Meet 2 :  Sábado 29/04/2023, 10 am.
 
+Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con lo solicitado en Sprint 1
+
+
+
+
 
 
 ** Meet 3 : 
