@@ -19,9 +19,15 @@ Se conversó sobre el proyecto que se había realizado en 2022 y se acordó cont
 
 Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con lo solicitado en Sprint 1
 
+- Se definió la creación del proyecto de Angular y cómo trabajar la creación de los componentes
+
+- Se listó las tareas a realizar y se distribuyó entre los miembros qué componentes trabajar cada uno
+
+-Se mantiene comunicación mediante grupo de WhatsApp a diario para poder avanzar todos en el pryecto
+
+-Se debatió sobre diseño y creación del DER y del Script legible en MySQL.
 
 
 
+** Meet 3 : Sábado 06/05/2023, 10 am.
 
-
-** Meet 3 : 
