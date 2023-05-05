@@ -27,9 +27,9 @@ Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con
 
 - Se listó las tareas a realizar y se distribuyó entre los miembros qué componentes trabajar cada uno
 
--Se mantiene comunicación mediante grupo de WhatsApp a diario para poder avanzar todos en el proyecto
+- Se mantiene comunicación mediante grupo de WhatsApp a diario para poder avanzar todos en el proyecto
 
--Se debatió sobre diseño y creación del DER y del Script legible en MySQL.
+- Se debatió sobre diseño y creación del DER y del Script legible en MySQL.
 
 
 
