@@ -18,7 +18,6 @@ Se conversó sobre el proyecto que se había realizado en 2022 y se acordó cont
 
 
 
-
 ** Meet 2 :  Sábado 29/04/2023, 10 am.
 
 Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con lo solicitado en Sprint 1
@@ -32,6 +31,26 @@ Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con
 - Se debatió sobre diseño y creación del DER y del Script legible en MySQL.
 
 
-
 ** Meet 3 : Sábado 06/05/2023, 10 am.
+
+Día sábado 06/05/2023, 10 am nos reunimos a través de Meet, para continuar trabajando lo solicitado en Sprint 1 y poder dar cierre al mismo:
+
+- Se hizo revisión de proyecto en Angular con avances de la semana
+- Se hizo revisión de lo solicitado en Sprint 1
+- Se comentó sobre lo trabajado por cada uno durante el Sprint y la creación de los componentes que se habían asignado
+- Se definió completar/seguir agregando el código que observemos esté pendiente en cada componente
+- Se revisó la carga en projets Backlog de US y se decidió ordenar y codificar con la nomenclatura correspondiente
+- Se revisaron las tareas cargadas y se planteó seguir la carga de las mismas e ir dando cierre a medida que quedan cumplidas por cada miembro
+
+
+
+
+
+** Meet 4 : Sábado 13/05/2023, 10 am.
+** Meet 5 : Sábado 20/05/2023, 10 am.
+** Meet 6 : Sábado 27/05/2023, 10 am.
+** Meet 7 : Sábado 03/06/2023, 10 am.
+
+
+
 
