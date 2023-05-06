@@ -10,7 +10,8 @@ Fecha Inicio = 24/04/2023 - Fecha de Fin = 05/05/2023
 ## Creo componente rutas
 ## Agrego contenido a secciones cursos y rutas
 ## Mergeo de belu a develop
-## Enruto componente ruta y cursos y agrego imagenes en assets 
+## Enruto componente ruta y cursos 
+## Agrego imágenes en assets 
 
 
 
