@@ -5,31 +5,20 @@ El grupo quedó conformado por 4 miembros que siguen del proyecto anterior y 4 n
 Se conversó sobre el proyecto que se había realizado en 2022 y se acordó continuar el mismo proyecto- 
  
 - Se acordó rol Scrum Master:  Nico Ramos.
-
 - Se hizo lectura de lo solicitado en Sprint 0 y se acordó ir trabajando en los puntos solicitados.
-
 - Se creó el project en Github.
-
 - Se avisan novedades/incovenientes a través de grupo de WhastApp para entre todos ayudarnos a solucionar y avanzar.
-
 - Se realiza Retrospective donde se comenta sobre las fallas o aspectos a mejorar del proyecto, que fueron surgiendo en sprint pasado.
-
 - Nos ponemos de a cuerdo sobre los días y horarios de Daily, serán los sábados a las 10hs.
-
-
 
 # Meet 2 :  Sábado 29/04/2023, 10 am.
 
 Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con lo solicitado en Sprint 1
 
 - Se definió la creación del proyecto de Angular y cómo trabajar la creación de los componentes
-
 - Se listó las tareas a realizar y se distribuyó entre los miembros qué componentes trabajar cada uno
-
 - Se mantiene comunicación mediante grupo de WhatsApp a diario para poder avanzar todos en el proyecto
-
 - Se debatió sobre diseño y creación del DER y del Script legible en MySQL.
-
 
 # Meet 3 : Sábado 06/05/2023, 10 am.
 
@@ -41,6 +30,10 @@ Día sábado 06/05/2023, 10 am nos reunimos a través de Meet, para continuar tr
 - Se definió completar/seguir agregando el código que observemos esté pendiente en cada componente
 - Se revisó la carga en projets Backlog de US y se decidió ordenar y codificar con la nomenclatura correspondiente
 - Se revisaron las tareas cargadas y se planteó seguir la carga de las mismas e ir dando cierre a medida que quedan cumplidas por cada miembro
+- Se acordó realizar una page cada miembro en Wiki para ir dejando registro de las tareas realizadas en cada Sprint
+
+
+* Se mantiene comunicación diaria entre miembros del grupo a través de grupo de WhastApp
 
 
 
