@@ -12,4 +12,4 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
 * ## Creación de componente "carrito"
 * ## Creación de componente "register"
 * ## Routing: importar componentes, agregar rutas, agregar enlaces.
-* ## Adición página 404.
+* ## Agrego componente page not found
