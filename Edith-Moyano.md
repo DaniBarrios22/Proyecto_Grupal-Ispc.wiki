@@ -4,12 +4,21 @@
    Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023
    
       
-  * 
+  * Modifico Readme.md
+  * Modifico Documento IEEE 830
+  * Creo Milletones, uno por cada Sprint
+  * Creo páginas en Wik (Reuniones-Miembros-Proyecto Final)
+  * Hago registro de primer Meet en WIKI
+  
+  
 
  ## Sprint 1
    Fecha Inicio =  24/04/2023 - Fecha de Fin = 05/05/2023 
 
- * 
+ * Creo componente footer
+ * Modifico componente footer usando Bootstrap
+ * Cargo tareas de cración de componentes en Project
+ 
 
  ## Sprint 2
    Fecha Inicio = 
