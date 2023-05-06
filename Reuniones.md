@@ -1,4 +1,4 @@
-** Meet 1 :  Sábado 15/04/2023, 10 am.
+# Meet 1 :  Sábado 15/04/2023, 10 am.
   
 Día sábado 15/04/2023, 10 am nos reunimos a través de Meet, para conocernos todos los miembros de grupo, que formamos para trabajar este proyecto en 1er cuatrimestre de 2023.
 El grupo quedó conformado por 4 miembros que siguen del proyecto anterior y 4 nuevos integrantes.
@@ -18,7 +18,7 @@ Se conversó sobre el proyecto que se había realizado en 2022 y se acordó cont
 
 
 
-** Meet 2 :  Sábado 29/04/2023, 10 am.
+# Meet 2 :  Sábado 29/04/2023, 10 am.
 
 Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con lo solicitado en Sprint 1
 
@@ -31,7 +31,7 @@ Día sábado 29/04/2023, 10 am nos reunimos a través de Meet, para trabajar con
 - Se debatió sobre diseño y creación del DER y del Script legible en MySQL.
 
 
-** Meet 3 : Sábado 06/05/2023, 10 am.
+# Meet 3 : Sábado 06/05/2023, 10 am.
 
 Día sábado 06/05/2023, 10 am nos reunimos a través de Meet, para continuar trabajando lo solicitado en Sprint 1 y poder dar cierre al mismo:
 
@@ -46,10 +46,10 @@ Día sábado 06/05/2023, 10 am nos reunimos a través de Meet, para continuar tr
 
 
 
-** Meet 4 : Sábado 13/05/2023, 10 am.
-** Meet 5 : Sábado 20/05/2023, 10 am.
-** Meet 6 : Sábado 27/05/2023, 10 am.
-** Meet 7 : Sábado 03/06/2023, 10 am.
+# Meet 4 : Sábado 13/05/2023, 10 am.
+# Meet 5 : Sábado 20/05/2023, 10 am.
+# Meet 6 : Sábado 27/05/2023, 10 am.
+#  Meet 7 : Sábado 03/06/2023, 10 am.
 
 
 
