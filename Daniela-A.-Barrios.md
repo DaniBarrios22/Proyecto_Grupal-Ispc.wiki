@@ -13,6 +13,7 @@
 * Creo una rama llamada DaniBar para realizar mis tareas.
 * Creo el componente navbar dentro de mi rama.
 * Agrego HTML y CSS al componente creado.
+* Participé de las reuniones
 * Realizo casos de uso y diagrama.
 * Realizo los pull request, merge  y cierro rama.
 
