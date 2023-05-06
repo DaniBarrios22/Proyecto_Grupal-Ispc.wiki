@@ -61,4 +61,4 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
 
 
  ## Sprint 2
-   Fecha Inicio = 2 -  Fecha de Fin = 2
+   Fecha Inicio = 08/05/2023 -  Fecha de Fin = 
