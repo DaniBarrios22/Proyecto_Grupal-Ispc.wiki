@@ -1,12 +1,12 @@
-Registro de tareas
+      REGISTRO TAREAS
 
  ## Sprint 0
    Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023
    
-      ANÁLISIS
+      
   * 
 
  ## Sprint 1
-   Fecha Inicio = 
+   Fecha Inicio =  24/04/2023 - Fecha de Fin = 05/05/2023 
 
 
