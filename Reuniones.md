@@ -42,7 +42,7 @@ Día sábado 06/05/2023, 10 am nos reunimos a través de Meet, para continuar tr
 # Meet 4 : Sábado 13/05/2023, 10 am.
 # Meet 5 : Sábado 20/05/2023, 10 am.
 # Meet 6 : Sábado 27/05/2023, 10 am.
-#  Meet 7 : Sábado 03/06/2023, 10 am.
+# Meet 7 : Sábado 03/06/2023, 10 am.
 
 
 
