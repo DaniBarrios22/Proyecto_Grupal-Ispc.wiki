@@ -18,7 +18,7 @@ Asigancion de US, seguido de Task
   * campo busqueda
   * nav 
 
-4. Aplico estilos en css al componente header y al componente login
+4. Aplico estilos en css, y html, al componente header y al componente login
 5. Enruto los enlaces del header hacia los respectivos componentes
 
 
