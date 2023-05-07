@@ -1,10 +1,10 @@
 # Sprint 0
 ## Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023
 
-1.Se definio Scrum Master.
-2.Planteamiento de User Histories y Task
-3.Se crearon Issues de las US
-4.Asigancion de US, seguido de Task
+1. Se definio Scrum Master.
+2. Planteamiento de User Histories y Task
+3. Se crearon Issues de las US
+4. Asigancion de US, seguido de Task
 
 # Sprint 1
 ## Fecha Inicio: 24/04/2023 - Fecha de Fin: 07/05/2023
