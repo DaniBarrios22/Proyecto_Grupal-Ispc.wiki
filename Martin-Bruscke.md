@@ -1,5 +1,5 @@
 # Sprint 0
-Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023
+## Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023
 
 1. 0.Se definio Scrum Master.
 2. 1.Planteamiento de User Histories y Task
@@ -7,7 +7,7 @@ Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023
 4. 3.Asigancion de US, seguido de Task
 
 # Sprint 1
-Fecha Inicio: 24/04/2023 - Fecha de Fin: 07/05/2023
+## Fecha Inicio: 24/04/2023 - Fecha de Fin: 07/05/2023
 Cierre: domingo, 7 mayo 2023, 11:59 PM
 1. Creo rama header-mb
 2. Creo rama feature-login-mb
