@@ -11,6 +11,6 @@ Fecha Inicio = 10/04/2023 - Fecha de Fin = 21/04/2023
 Fecha Inicio = 24/04/2023 - Fecha de Fin = 07/05/2023
 
 * Cree mi rama feature-Luca.
-* Cree el componente Home dentro de mi rama.
+* Cree el componente News dentro de mi rama.
 * Agregue HTML y CSS al componente creado.
 * Participé de las reuniones realizadas 1 vez a la semana.
