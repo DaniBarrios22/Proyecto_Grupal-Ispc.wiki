@@ -69,12 +69,12 @@ El goal de este sprint es construir un frontend dinámico. Por ello, se requiere
 
 Se requiere:
 
-Crear servicios que consuman un API Rest de prueba. Para realizar las peticiones http, utilizar el servicio de HttpClient. 
-Inyectar a los componentes los correspondientes servicios a fin de que los componentes puedan acceder a los datos y mostrarlos en pantalla. Incluye enlace de datos (Data binding).
-Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
+ - Crear servicios que consuman un API Rest de prueba. Para realizar las peticiones http, utilizar el servicio de HttpClient. 
+ - Inyectar a los componentes los correspondientes servicios a fin de que los componentes puedan acceder a los datos y mostrarlos en pantalla. Incluye enlace de datos (Data binding).
+ - Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
 
    BACKEND
 
-Establecer el modelo de base de datos del primer sprint en Django usando clases.
-Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
-Crear un ABM de productos/servicios utilizando el panel de control de Django.
+ - Establecer el modelo de base de datos del primer sprint en Django usando clases.
+ - Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
+ - Crear un ABM de productos/servicios utilizando el panel de control de Django.
