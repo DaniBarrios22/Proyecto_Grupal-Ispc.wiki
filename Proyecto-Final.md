@@ -64,6 +64,7 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
   Fecha Inicio = 08/05/2023 -  Fecha de Fin = 19/05/2023 
 
    FRONTEND 
+
 El goal de este sprint es construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. https://www.npmjs.com/package/json-server).
 
 Se requiere:
@@ -73,6 +74,7 @@ Inyectar a los componentes los correspondientes servicios a fin de que los compo
 Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
 
    BACKEND
+
 Establecer el modelo de base de datos del primer sprint en Django usando clases.
 Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
 Crear un ABM de productos/servicios utilizando el panel de control de Django.
