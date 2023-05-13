@@ -36,10 +36,19 @@ Día sábado 06/05/2023, 10 am nos reunimos a través de Meet, para continuar tr
 * Se mantiene comunicación diaria entre miembros del grupo a través de grupo de WhastApp
 
 
-
-
-
 # Meet 4 : Sábado 13/05/2023, 10 am.
+
+Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2:
+
+- Se hizo revisión de lo requerido en Sprint 2
+- Se propueso una división de tareas entre miembros y en dos grupo Back-end y Front-end
+- Se listó las tareas a realizar y se distribuyó entre los miembros
+- Se hicieron avances en Fron-end, revisando código, cambios para poder hacer push a Github
+
+- Se mantiene comunicación mediante grupo de WhatsApp a diario para poder avanzar todos en el proyecto y hacer la entrega de lo solicitado en Sprint 2 a su cierre.
+
+
+
 # Meet 5 : Sábado 20/05/2023, 10 am.
 # Meet 6 : Sábado 27/05/2023, 10 am.
 # Meet 7 : Sábado 03/06/2023, 10 am.
