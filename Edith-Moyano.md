@@ -23,7 +23,16 @@
  
 
 # Sprint 2
-   Fecha Inicio = 
+   Fecha Inicio = Fecha Inicio =  08/05/2023 - Fecha de Fin = 19/05/2023 
 
- * 
+ * Designados para trabajar en Back-end los miembros de grupo Daniela, Martin y Edith, buscamos información cada miembro, y vamos interiorizándonos en nueva temática, Django.
 
+ * Nos reunimos por Meet día  16/05/2023 a las 8 am y en la hora de reunión definimos crear una rama feature-backend en la que trabajaremos e iremos subiendo los avances de Backend. Durante la misma reunión y de manera conjunta, ejecutando el código Martin, creamos la base Django:
+  - Generamos entorno virtual con Venv (python -m venv venv)
+  - Instalamos Django en entorno creado (pip install django)
+  - Instalamos Restframework en entorno (pip install restframework)
+  - Creamos el Proyecto con el comando  (django-admin startproject capacit)
+  - Subimos a rama remota estos cambios
+  - Analizamos el script de BD para definir las clases a crear
+ 
+Durante la misma reunión compartimos material para seguir estudiando temática y luego coordianr la creación de app y seguir avanzando en lo solicitado de Sprint.
