@@ -61,7 +61,7 @@ Este proyecto tiene como objetivo la creación de un sitio Web completo
 
 
  ## Sprint 2
-  Fecha Inicio = 08/05/2023 -  Fecha de Fin = 19/05/2023 
+  Fecha Inicio = 08/05/2023 -  Fecha de Fin = 21/05/2023 
 
 FRONTEND 
 
