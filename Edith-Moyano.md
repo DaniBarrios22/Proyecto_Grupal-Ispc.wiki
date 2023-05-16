@@ -23,7 +23,7 @@
  
 
 # Sprint 2
-   Fecha Inicio = Fecha Inicio =  08/05/2023 - Fecha de Fin = 19/05/2023 
+   Fecha Inicio = Fecha Inicio =  08/05/2023 - Fecha de Fin = 21/05/2023 
 
  * Designados para trabajar en Back-end los miembros de grupo Daniela, Martin y Edith, buscamos información cada miembro, y vamos interiorizándonos en nueva temática, Django.
 
@@ -36,3 +36,6 @@
   - Analizamos el script de BD para definir las clases a crear
  
 Durante la misma reunión compartimos material para seguir estudiando temática y luego coordianr la creación de app y seguir avanzando en lo solicitado de Sprint.
+
+  * Se mantiene conversación e intercambio de ideas/info a través de Whastapp para seguir avanzando en el proyecto.
+ 
