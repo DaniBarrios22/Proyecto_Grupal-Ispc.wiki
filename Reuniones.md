@@ -49,7 +49,17 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 
 
 
-# Meet 5 : Sábado 20/05/2023, 10 am.
+* Durante la semana 15/05 a 19/05  los miembros Luca y Antonella, confirmaron que dejaban de formar parte del grupo, quedando entonces 6 miembros activos.
+  Se modifican página miembros en Wiki
+ 
+
+# Meet 5 : Sábado 20/05/2023, 15 pm.
+
+
+
+
+
+
 # Meet 6 : Sábado 27/05/2023, 10 am.
 # Meet 7 : Sábado 03/06/2023, 10 am.
 
