@@ -35,7 +35,22 @@
   - Subimos a rama remota estos cambios
   - Analizamos el script de BD para definir las clases a crear
  
-Durante la misma reunión compartimos material para seguir estudiando temática y luego coordianr la creación de app y seguir avanzando en lo solicitado de Sprint.
+Durante la misma reunión compartimos material para seguir estudiando temática y luego coordinar la creación de app y seguir avanzando en lo solicitado de Sprint.
 
   * Se mantiene conversación e intercambio de ideas/info a través de Whastapp para seguir avanzando en el proyecto.
+
+ * En la semana realicé la creación de App dentro de proyecto Django. Se creó una primera tabla User. Se subieron cambios a rama feature-backend. 
+   Además se agregó equirement.txt con los modulos de DJANGO y DJANGORESTFRAMEWORK para que en nuestro entorno vayan quedando las versiones de los módulos q vamos instalando. Luego se realizó la instalación con pip install -r requirements.txt
+
+
+ * Nos reunimos por Meet día  19/05/2023 a las 8 am:
+ - revisamos los avances en Back-end
+ - solucionamos algunos conflictos 
+ - Se revisó el modelo de DB, para crearlo en Lucidchart y completar la creación de las clases faltantes del modelo.
+
+ Nos distribuimos la creación de las tablas, y se continúa la lectura de material subido día jueves a plataforma + videos de cursos para seguir avanzando 
+ en el proyecto
+
+ 
+
  
