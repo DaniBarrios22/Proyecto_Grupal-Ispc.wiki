@@ -49,9 +49,10 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 
 
 
-* Durante la semana 15/05 a 19/05  los miembros Luca y Antonella, confirmaron que dejaban de formar parte del grupo, quedando entonces 6 miembros activos.
+* Durante la semana 15/05 a 19/05 dejaron de formar parte de grupo los miembros Luca Cantú y Joana Antonella Silva Bayon; 
+  quedando entonces 6 miembros activos.
   Se modifican página miembros en Wiki
- 
+
 
 # Meet 5 : Sábado 20/05/2023, 15 pm.
 
