@@ -32,6 +32,8 @@
 - email: martinbruscke77@gmail.com
 - https://github.com/brumar77
 
+
+Dejaron de formar parte de grupo en Sprint 2: 
 *Luca Cantú
 - Comisión 5
 - email:cantuluca97@gmail.com 
