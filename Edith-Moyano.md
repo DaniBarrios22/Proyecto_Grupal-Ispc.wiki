@@ -41,7 +41,9 @@
 
    * Se mantiene conversación e intercambio de ideas/info a través de Whastapp para seguir avanzando en el proyecto.
 
-   * En la semana realicé la creación de App dentro de proyecto Django. Se creó una primera tabla User. Se subieron cambios a rama feature-backend. 
+   * En la semana realicé la creación de App dentro de proyecto Django. Y creación de una primera tabla User. 
+     Se subieron cambios a rama feature-backend. 
+
      Además se agregó equirement.txt con los modulos de DJANGO y DJANGORESTFRAMEWORK para que en nuestro entorno vayan quedando las versiones de los 
      módulos q vamos instalando. Luego se realizó la instalación con pip install -r requirements.txt
 
@@ -50,14 +52,13 @@
      - revisamos los avances en Back-end
      - solucionamos algunos conflictos 
      - Se revisó el modelo de DB, para crearlo en Lucidchart y completar la creación de las clases faltantes del modelo.
+     - Nos distribuimos la creación de las tablas, y se continúa la lectura de material subido día jueves a plataforma + videos de cursos para seguir 
+       avanzando en el proyecto
+   *Completamos la creación de la BD con clases en Django- 
+   * Participamos de Meet grupal, día Sábado 20/05/2023, 15 pm.  y allí se acordó subir resto de cambios para luego hacer el merge a develop. 
 
-   Nos distribuimos la creación de las tablas, y se continúa la lectura de material subido día jueves a plataforma + videos de cursos para seguir 
-   avanzando en el proyecto
 
-  * En el Meet grupal de día sábado se acordó subir resto de cambios para luego hacer el merge a develop. 
-
-
-# Sprint 3
+# 
 
  
 
