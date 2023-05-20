@@ -57,7 +57,11 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 # Meet 5 : Sábado 20/05/2023, 15 pm.
 
 - Se hizo revisión de lo requerido en Sprint 2
-- 
+- Se hizo revisíon de los avances de proyecto y se acordó resolver algunos conflictos y luego se harán los merge de las ramas a develop y luego a main para dejar subido el pryecto y cumplir la entrega de sprint.
+-  
+-  
+-  
+-  
 -  
 
 
