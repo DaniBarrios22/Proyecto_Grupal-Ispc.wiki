@@ -20,3 +20,11 @@ Cierre: domingo, 7 mayo 2023, 11:59 PM
 5. Aplico estilos en css, y html, al componente header y al componente login
 6. Enruto los enlaces del header hacia los respectivos componentes
 
+# Sprint 2
+## Fecha Inicio: 08/05/2023 - Fecha de Fin: 21/05/2023
+Cierre: domingo, 21 mayo 2023, 11:59 PM
+1. Nos dividimos el trabajo, entre Fronted y Backend
+2. Creo rama feature-backend
+3. Investigamos como crear el proyecto, mas la app, mas los models, mas enrutarlos, y la serializacion, como asi la configuracion general del proyeto.
+4. Llevamos adelante el punto 3.
+5. Levantamos nuestro entorno virtual y guardamos cada uno de los modulos necesarios y opcionales, en un requirements.txt, para nuestra appcapacit
