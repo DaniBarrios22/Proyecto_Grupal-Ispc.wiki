@@ -21,6 +21,9 @@
 # Sprint 2:
 
 * Trabajo en rama feature-Backend
+* Creo entorno virtual y lo activo
 * Creo las clases Teacher y Courses
 * Realizo la migration
 * Creo superusuario 
+* Participé de las reuniones
+* Realizo los pull request, merge  y cierro rama.
