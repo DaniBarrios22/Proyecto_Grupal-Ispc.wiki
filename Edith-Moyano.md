@@ -51,6 +51,7 @@ Durante la misma reunión compartimos material para seguir estudiando temática 
  Nos distribuimos la creación de las tablas, y se continúa la lectura de material subido día jueves a plataforma + videos de cursos para seguir avanzando 
  en el proyecto
 
+
  
 
  
