@@ -19,15 +19,16 @@
  * Agrego párrafo en componente footer
  * Modifico componente footer usando Bootstrap
  * Cargo tareas de cración de componentes en Project
- * 
  
 
 # Sprint 2
    Fecha Inicio = Fecha Inicio =  08/05/2023 - Fecha de Fin = 21/05/2023 
 
- * Designados para trabajar en Back-end los miembros de grupo Daniela, Martin y Edith, buscamos información cada miembro, y vamos interiorizándonos en nueva temática, Django.
+  * Designados para trabajar en Back-end los miembros de grupo Daniela, Martin y Edith, buscamos información cada miembro, y vamos interiorizándonos en 
+    nueva temática, Django.
 
- * Nos reunimos por Meet día  16/05/2023 a las 8 am y en la hora de reunión definimos crear una rama feature-backend en la que trabajaremos e iremos subiendo los avances de Backend. Durante la misma reunión y de manera conjunta, ejecutando el código Martin, creamos la base Django:
+  * Nos reunimos por Meet día  16/05/2023 a las 8 am y en la hora de reunión definimos crear una rama feature-backend en la que trabajaremos e iremos 
+    subiendo los avances de Backend. Durante la misma reunión y de manera conjunta, ejecutando el código Martin, creamos la base Django:
   - Generamos entorno virtual con Venv (python -m venv venv)
   - Instalamos Django en entorno creado (pip install django)
   - Instalamos Restframework en entorno (pip install restframework)
@@ -35,22 +36,28 @@
   - Subimos a rama remota estos cambios
   - Analizamos el script de BD para definir las clases a crear
  
-Durante la misma reunión compartimos material para seguir estudiando temática y luego coordinar la creación de app y seguir avanzando en lo solicitado de Sprint.
+   Durante la misma reunión compartimos material para seguir estudiando temática y luego coordinar la creación de app y seguir avanzando en lo solicitado 
+   de Sprint.
 
-  * Se mantiene conversación e intercambio de ideas/info a través de Whastapp para seguir avanzando en el proyecto.
+   * Se mantiene conversación e intercambio de ideas/info a través de Whastapp para seguir avanzando en el proyecto.
 
- * En la semana realicé la creación de App dentro de proyecto Django. Se creó una primera tabla User. Se subieron cambios a rama feature-backend. 
-   Además se agregó equirement.txt con los modulos de DJANGO y DJANGORESTFRAMEWORK para que en nuestro entorno vayan quedando las versiones de los módulos q vamos instalando. Luego se realizó la instalación con pip install -r requirements.txt
+   * En la semana realicé la creación de App dentro de proyecto Django. Se creó una primera tabla User. Se subieron cambios a rama feature-backend. 
+     Además se agregó equirement.txt con los modulos de DJANGO y DJANGORESTFRAMEWORK para que en nuestro entorno vayan quedando las versiones de los 
+     módulos q vamos instalando. Luego se realizó la instalación con pip install -r requirements.txt
 
 
- * Nos reunimos por Meet día  19/05/2023 a las 8 am:
- - revisamos los avances en Back-end
- - solucionamos algunos conflictos 
- - Se revisó el modelo de DB, para crearlo en Lucidchart y completar la creación de las clases faltantes del modelo.
+   * Nos reunimos por Meet día  19/05/2023 a las 8 am:
+     - revisamos los avances en Back-end
+     - solucionamos algunos conflictos 
+     - Se revisó el modelo de DB, para crearlo en Lucidchart y completar la creación de las clases faltantes del modelo.
 
- Nos distribuimos la creación de las tablas, y se continúa la lectura de material subido día jueves a plataforma + videos de cursos para seguir avanzando 
- en el proyecto
+   Nos distribuimos la creación de las tablas, y se continúa la lectura de material subido día jueves a plataforma + videos de cursos para seguir 
+   avanzando en el proyecto
 
+  * En el Meet grupal de día sábado se acordó subir resto de cambios para luego hacer el merge a develop. 
+
+
+# Sprint 3
 
  
 
