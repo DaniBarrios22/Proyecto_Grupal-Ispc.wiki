@@ -1,7 +1,7 @@
 Clonar Repositorio:
 git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 
-Para Front:
+  - Para Front:
 1) npm install dentro de C:\...\Proyecto_Grupal-Ispc\Front-end\CapacitApp
 
 2) npm install -g json-server (instalación global) (si no se hizo antes)
