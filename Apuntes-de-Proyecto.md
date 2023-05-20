@@ -1,7 +1,7 @@
 Clonar Repositorio:
 git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 
-  - Para Front:
+       FRONT-END
 1) npm install dentro de C:\...\Proyecto_Grupal-Ispc\Front-end\CapacitApp
 
 2) npm install -g json-server (instalación global) (si no se hizo antes)
@@ -12,7 +12,7 @@ git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 4) Abrir http://localhost:4200/
 
 
-Para Back:
+       BACK-END
 1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Proyecto_Grupal-Ispc
    Comando: python -m venv venv ( o py -m venv venv)
 
