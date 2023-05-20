@@ -18,4 +18,9 @@
 * Realizo casos de uso y diagrama.
 * Realizo los pull request, merge  y cierro rama.
 
+# Sprint 2:
 
+* Trabajo en rama feature-Backend
+* Creo las clases Teacher y Courses
+* Realizo la migration
+* Creo superusuario 
