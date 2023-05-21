@@ -2,7 +2,7 @@
 
 # #Proyecto Final : CapacIT (Grupo n°62 - año 2022)
 
-*Jorge Nicolas Ramos
+*Jorge Nicolás Ramos
 - Comisión 5 
 - email: jnicolas.ramos10@gmail.com
 - Github: https://github.com/jnramos24
@@ -34,6 +34,7 @@
 
 
 Dejaron de formar parte de grupo en Sprint 2: 
+
 *Luca Cantú
 - Comisión 5
 - email:cantuluca97@gmail.com 
