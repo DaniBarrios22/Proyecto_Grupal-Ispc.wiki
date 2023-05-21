@@ -19,7 +19,7 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
 
 # Sprint 2
 
-Fecha Inicio = 08/05/2023 -  Fecha de Fin = 19/05/2023 
+Fecha Inicio = 08/05/2023 -  Fecha de Fin = 21/05/2023 
 
 * ## Creación perfil.component
 * ## Creación perfil.service
