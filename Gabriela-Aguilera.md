@@ -23,11 +23,12 @@ Fecha Inicio = 08/05/2023 -  Fecha de Fin = 19/05/2023
 
 * ## Creación perfil.component
 * ## Creación perfil.service
+* ## Definición de lista de perfiles de usuarios en archivo db.json 
 * ## Creación interface perfil en carpeta Models
-* ## En componente perfil, importación de PerfilService y la clase Perfil de la carpeta Models
-* ## En componente perfil, dentro del constructor, inyección de PerfilService
+* ## En perfil.component.ts, importación de PerfilService y la clase Perfil de la carpeta Models
+* ## En perfil.component.ts, dentro del constructor, inyección de PerfilService
 * ## Inicialización del componente Perfil con el método ngOnInit
 * ## Definición del método getPerfil() que toma un parámetro usuarioId de tipo number. Obtiene el perfil del usuario a través del servicio PerfilService.
-* ## Definición de lista de perfiles de usuarios en archivo db.json 
+* ## En perfil.component.html se realiza el enlace de datos mediante la interpolación ( accede a las propiedades y métodos del componente en la plantilla y muestra su contenido)
 
 
