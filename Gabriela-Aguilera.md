@@ -13,7 +13,7 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
 * ## Adición de ítem "carrito" al nav en archivos .html
 * ## Creación de componente "carrito"
 * ## Creación de componente "register"
-* ## Routing: importar componentes, agregar rutas, agregar enlaces.
+* ## Routing: importar componentes, agregar rutas, agregar enlaces
 * ## Agrego componente page not found
 * ## Creación de componente "login"
 
