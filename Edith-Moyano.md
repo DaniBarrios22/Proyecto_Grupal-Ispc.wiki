@@ -58,8 +58,13 @@
    * Participamos de Meet grupal, día Sábado 20/05/2023, 15 pm.  y allí se acordó subir resto de cambios para luego hacer el merge a develop. 
 
 
-# 
+# Sprint 3
 
- 
+Fecha Inicio = Fecha Inicio =  22/05/2023 - Fecha de Fin = 04/06/2023 
 
+ * Agrego método str a clases en models en Back-end
+ * Completo Wiki de reuniones y de Sprints
+ * Participo de Meet grupales
+ * 
+ * 
  
