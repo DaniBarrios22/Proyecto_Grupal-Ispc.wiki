@@ -61,9 +61,15 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 
 
 
-# Meet 6 : Jueves 25/05/2023, 10.30 am
+# Meet 6 : Jueves 25/05/2023, 15 hs:
 
-Sábado 27/05/2023, 10 am.
+- Se
+- Se
+- Se
+- Se
+- Se
+
+
 
 # Meet 7 : Sábado 03/06/2023, 10 am.
 
