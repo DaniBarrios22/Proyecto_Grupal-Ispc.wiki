@@ -14,6 +14,7 @@ git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 
        BACK-END
 1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Proyecto_Grupal-Ispc
+
    Comando: python -m venv venv ( o py -m venv venv)
 
 2) Activar entorno virtual, dentro de C:\...\Proyecto_Grupal-Ispc\venv\Scripts> activate
