@@ -63,15 +63,16 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 
 # Meet 6 : Jueves 25/05/2023, 15 pm
 
-- 
-- 
-- 
-- 
-- 
+- Se hizo lectura de lo solicitado en Sprint 3
+- Se propueso continuar con la división de tareas entre miembros en dos grupo Back-end y Front-end.
+- Se acordó leer material de Angular sobre Formularios y Validación de Formularios disponibles para ir realizando lo solicitado en Fron-end
+- Se acoerdó buscar material, videos sobre lo solicitado en Back-End
+
+- Se mantiene comunicación mediante grupo de WhatsApp a diario para poder avanzar todos en el proyecto
+- Se acoerdó avanzar en estos dos días y coordinar un nuevo encuentro de ser posible el día Sábado 27/05 para ver avances y dudas a resolver en grupo.
 
 
-
-# Meet 7 : Sábado 03/06/2023, 10 am.
+# Meet 7 : Sábado 27/05/2023, 10 am.
 
 
 
