@@ -72,7 +72,12 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 - Se acoerdó avanzar en estos dos días y coordinar un nuevo encuentro de ser posible el día Sábado 27/05 para ver avances y dudas a resolver en grupo.
 
 
-# Meet 7 : Sábado 27/05/2023, 10 am.
+# Meet 7 : Domingo 04/06/2023, 16 pm.
+- Se revisaron avances logrados en lo solicitado en Sprint 3, principalmente en realción A Frontend
+- Se habló sobre la deuda técnica que tenemos, en relación a Back-end.
+- Se habló sobre la tardanza en la disposición del material y videos de profesores sobre lo requerido en sprint 3.
+- Se definió seguir intentando lograr el funcionamiento de login/logout de Backend, ya que no se pudo encontrar en la plataforma video de la clase 
+  del viernes 02/06/2023 para ver si en la misma se explicó, y tampoco encontramos que en otra clase de la semana se diera explicación sobre definición de la Api Rest y los endpoints necesarios para las funcionalidades de: Registro de usuarios y Login de usuarios. Pese a la búsqueda de videos, lectura de material, varias pruebas realizadas, etc. no se logró que funcione hasta el momento.-
 
 
 
