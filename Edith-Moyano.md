@@ -65,6 +65,7 @@ Fecha Inicio = Fecha Inicio =  22/05/2023 - Fecha de Fin = 04/06/2023
  * Agrego método str a clases en models en Back-end
  * Completo Wiki de reuniones y de Sprints
  * Participo de Meet grupales
- * 
- * 
+ * Hago pruebas para requerimientos de Back-end de Sprint, buscando material en Web y videos del 22/05 al 30/05
+ * Creo una rama feature-backend-2 para con video compartido por profesor el día 30/05, logro hacer una prueba Course
+ *  
  
