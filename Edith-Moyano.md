@@ -66,6 +66,6 @@ Fecha Inicio = Fecha Inicio =  22/05/2023 - Fecha de Fin = 04/06/2023
  * Completo Wiki de reuniones y de Sprints
  * Participo de Meet grupales
  * Hago pruebas para requerimientos de Back-end de Sprint, buscando material en Web y videos del 22/05 al 30/05
- * Creo una rama feature-backend-2 para con video compartido por profesor el día 30/05, logro hacer una prueba Course
+ * Creo una rama feature-backend-2 para con video compartido por profesor el día 30/05, logro hacer una prueba Course, ver la lista de cursos, agrega uno desde panel de control de Django y consultar todos desde /api/v1
  *  
  
