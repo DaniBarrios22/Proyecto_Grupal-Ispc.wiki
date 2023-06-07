@@ -118,11 +118,12 @@ OPCIONAL: Token validación del login con JWT.
 *** NOTA: para agilizar la vista del proyecto y simular una presentación de una "Demo" será necesario que el grupo completo realice una presentación del producto (MVP) con las funcionalidades incorporadas hasta el momento del cierre de Sprint.
 
 ## Sprint 4
-  Fecha Inicio = 05/06/2023 -  Fecha de Fin = 16/06/2023
+  Fecha Inicio = 05/06/2023 -  Fecha de Fin = 18/06/2023
 
-  Requerimientos en Incremento al producto
+  
 
         FUNCIONALIDADES COMPLETAS (front + back integrado)
+
 
   * Tablero de control para usuarios:
     -Mostrar catálogo (mínimo 3 productos o servicios o suscripción). 
