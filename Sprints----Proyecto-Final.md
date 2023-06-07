@@ -116,3 +116,24 @@ OPCIONAL: Token validación del login con JWT.
         GESTION DE PROYECTO
 
 *** NOTA: para agilizar la vista del proyecto y simular una presentación de una "Demo" será necesario que el grupo completo realice una presentación del producto (MVP) con las funcionalidades incorporadas hasta el momento del cierre de Sprint.
+
+## Sprint 4
+  Fecha Inicio = 05/06/2023 -  Fecha de Fin = 16/06/2023
+
+  Requerimientos en Incremento al producto
+
+        FUNCIONALIDADES COMPLETAS (front + back integrado)
+
+  * Tablero de control para usuarios:
+    -Mostrar catálogo (mínimo 3 productos o servicios o suscripción). 
+    -Seleccionar para comprar. 
+    -Simular Pago con API Mercado Pago o similar https://www.mercadopago.com.ar/developers/es/docs#online-payments
+  * Tablero de control administrador CRUD básico funcional de producto y cliente.
+
+  * Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki.
+  * Actualizado todo el proyecto en GitHub como respaldo 
+
+  * Demo final en video con participación de todo el equipo describiendo todas las funcionalidades. (quien no explique en el mismo alguna de las 
+  funcionalidades/código/gestión del proyecto, no será tenido en cuenta para calificación)
+  
+OPCIONAL: Sitio publicado en Servidor
