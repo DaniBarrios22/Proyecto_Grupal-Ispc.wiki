@@ -27,3 +27,19 @@
 * Creo superusuario 
 * Participé de las reuniones
 * Realizo los pull request, merge  y cierro rama.
+
+# Sprint 3:
+
+* Agrego cursos y usuarios a la base de datos mediante el 
+ABM de Django
+* Completo Wiki 
+* Participé de las reuniones junto con el equipo de backend y también con todo el grupo
+* Realizo la prueba del paso a paso del material de estudio para crear login y register
+* Creo una rama feature-dani para hacer pruebas.
+* Completo documentación IEEE
+
+# Sprint 4:
+
+* Completo Wiki 
+* Completo documentación IEEE
+* Participé de las reuniones junto con el equipo de backend y también con todo el grupo
