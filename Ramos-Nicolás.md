@@ -8,9 +8,15 @@
 ### Creo componente home para enrutar nuestras paginas en sección principal.
 ### Instalo Bootstrap y bootstrap-icons.
 ### Creo modelo entidad relación y script en sql con workbench.
-#Sprint2
+# Sprint2
 ### Instalo json-server y creo db.json
 ### Creo course-service y course-card.component.
 ### Implemento course-service para traer datos de cursos en cada card-course desde la db.json.
 ### Implemento course-service para guardar datos de cursos en cada card-course desde la db.json
 ### Agrego tareas y cierro las realizadas por el equipo.
+# Sprint3
+### Conecto vista de cursos con backend para persistir en sqlite desde el front.
+### Modifico formularios para el funcionamiento
+### Implemento Auth0 como logueo del front protegiendo vistas de acuerdo a usuario logueado o no.
+### agrego autenticación con github
+# Sprint4
