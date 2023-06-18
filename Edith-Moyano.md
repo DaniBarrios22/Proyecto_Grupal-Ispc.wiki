@@ -69,5 +69,13 @@ Fecha Inicio = Fecha Inicio =  22/05/2023 - Fecha de Fin = 04/06/2023
  * Creo una rama feature-backend-2 para con video compartido por profesor el día 30/05, logro hacer una prueba Course, ver la lista de cursos, agrega uno desde panel de control de Django y consultar todos desde http://127.0.0.1:8000/api/v1
  * Creo una rama feature-backend-regloguser desde Rama feature-backend-2 para hacer la misma prueba con el resto de las tablas de models.
  * Sigo haciendo búsqueda de material y pruebas para la solicitu de login/registro
- *  
+ 
+# Sprint 4
+
+Fecha Inicio = Fecha Inicio =  05/06/2023 - Fecha de Fin = 20/06/2023 
+
+ * 
+ * 
+ * 
+ 
  
