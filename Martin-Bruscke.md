@@ -41,8 +41,7 @@ b. Login
 2. Se dificulto, ya que habia mucha informacion inexacta, y no podiamos seguir un hilo en comun
 
 # Sprint 4
-## Fecha Inicio:  - Fecha de Fin: 
-Cierre:
+## Fecha Inicio = 05/06/2023 -  Fecha de Fin = 18/06/2023
 1. Se completo el registro.
 3. Se agrego autenticacion con Token. 
 4. Login a traves de la ruta token/ , que se encarga de verificar al usuario, y devolver el token para iniciar session.
