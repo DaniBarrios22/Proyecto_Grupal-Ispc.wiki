@@ -48,7 +48,6 @@ Cierre:
 4. ...
 5. ...
 
->[!NOTE]
-   >
-   >Apa la lala.
-
+  | Hello | World |
+   |---|---|
+   | How | are you? |
