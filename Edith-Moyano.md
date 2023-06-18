@@ -74,8 +74,11 @@ Fecha Inicio = Fecha Inicio =  22/05/2023 - Fecha de Fin = 04/06/2023
 
 Fecha Inicio = Fecha Inicio =  05/06/2023 - Fecha de Fin = 20/06/2023 
 
- * 
- * 
- * 
+ * Completo Wiki de reuniones y de Sprints
+ * Participo de Meet grupales
+ * Hago pruebas para requerimientos de Back-end de Sprint, buscando material en Web y videos
+ * Creamos en conjunto con Belén, conectadas en Meet día 17/06/2023 una rama feature-knox para implementar knox para registro y login. 
+   Logramos hacer registro, http://127.0.0.1:8000/api/v1/registro
+ * Sigo haciendo búsqueda de material y pruebas para los requerimientos de último sprint
  
  
