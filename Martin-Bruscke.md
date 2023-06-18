@@ -48,5 +48,7 @@ Cierre:
 4. ...
 5. ...
 
-
+>[!NOTE]
+   >
+   >This is note text.
 
