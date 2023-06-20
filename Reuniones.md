@@ -88,6 +88,10 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 
 # Meet 9 : Martes 20/06/2023, 19 hs
 
-
-
+- Se revisaron avances logrados en lo solicitado en Sprint 4 y se hace una revisión general.
+- Se coordina para hacer video grupal de proyecto para cierre.
+- Se hace lectura de la devolución de Sprint recibido en el día de la fecha 20/06/23. 
+  Se aclara respesto de los puntos "en proceso/no logrado" de Sprint 3, que los mismo ya están funcionales en rama Develop, con el merge que se haga hoy 
+  a main quedarían cumplidos.
+- Se acuerda hacer merge de rama Develop a rama main.
 
