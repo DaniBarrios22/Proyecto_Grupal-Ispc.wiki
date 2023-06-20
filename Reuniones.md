@@ -79,6 +79,9 @@ Día sábado 13/05/2023, 10 am nos reunimos a través de Meet, para ver Sprint 2
 - Se definió seguir intentando lograr el funcionamiento de login/logout de Backend, ya que no se pudo encontrar en la plataforma video de la clase 
   del viernes 02/06/2023 para ver si en la misma se explicó, y tampoco encontramos que en otra clase de la semana se diera explicación sobre definición de la Api Rest y los endpoints necesarios para las funcionalidades de: Registro de usuarios y Login de usuarios. Pese a la búsqueda de videos, lectura de material, varias pruebas realizadas, etc. no se logró que funcione hasta el momento.-
 
+# Meet 8 : Domingo 18/06/2026
+
+# Meet 9 : Martes 20/06/2023
 
 
 
