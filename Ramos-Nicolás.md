@@ -25,4 +25,4 @@
 ### Elimino Auth0 para implementar authenticación JWT.
 ### Implemento login y logout utilizando cookies para guardar token de usuario.
 ### Configuro los httpHeaders para que envie token a los endpoints securizados de Django.
-### Modifica vista de cursos para que solo puedan cargar cursos y ver cursos lo usuarios logueados.
+### Modifico vista de cursos para que solo puedan cargar cursos y ver cursos lo usuarios logueados.
