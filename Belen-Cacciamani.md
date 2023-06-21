@@ -32,15 +32,15 @@ Fecha Inicio = 08/05/2023 - Fecha de Fin = 21/05/2023
 ## Defino y sincroniso formGrup de datos requeridos.
 ## Se agregan clases de Bootstrap alert alert-danger para darle estilo de advertencia.
 
-#Sprint 4
+# Sprint 4
 Fecha Inicio = Fecha Inicio = 05/06/2023 - Fecha de Fin = 20/06/2023
 
-##Durante los sprint anteriormente trabaje en conjunto con Gabriela y Nicolas en Front-End.
-##Modifico componente course-card.component.html y creo ventana modal para acceder a más información de curso también con botón para comprar.
-##Agrego alerta de validacion de email en login.
+## Durante los sprint anteriormente trabaje en conjunto con Gabriela y Nicolas en Front-End.
+## Modifico componente course-card.component.html y creo ventana modal para acceder a más información de curso también con botón para comprar.
+## Agrego alerta de validacion de email en login.
 
-##Este ultimo sprint tambien me sume en Backend. Creamos en conjunto con Edith, conectadas en Meet día 17/06/2023 una rama feature-knox para implementar knox para registro y login. Logramos hacer registro, http://127.0.0.1:8000/api/v1/registro
+## Este ultimo sprint tambien me sume en busqueda de reursos para e implementación de ejemplos en clases de Backend. Creamos en conjunto con Edith, conectadas en Meet día 17/06/2023 una rama feature-knox para implementar knox para registro y login. Logramos hacer registro, http://127.0.0.1:8000/api/v1/registro
 
-##Participo del Meet de cierre de Proyecto día Martes 20/06/2023, 19 hs.
+## Participo del Meet de cierre de Proyecto día Martes 20/06/2023, 19 hs.
 
-##Participo en realzación de video de Front-End.
+## Participo en realzación de video de Front-End.
