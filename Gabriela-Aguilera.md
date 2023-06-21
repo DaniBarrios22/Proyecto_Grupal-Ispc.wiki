@@ -51,13 +51,7 @@ Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023
 
 * ## Se agregan clases de Bootstrap alert alert-danger para darle estilo de advertencia.
 
-# Sprint 4:
 
-Fecha Inicio = 05/06/2023 -  Fecha de Fin = 18/06/2023
-
-* ##
-* ##
-* ##
 
 
 
