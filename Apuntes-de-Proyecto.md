@@ -32,8 +32,10 @@ git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 5) Levantar servidor/admin :  http://127.0.0.1:8000/admin para acceder a panel de Django
 
    Usuario: Administrador
-
    Contraseña: 1234
+
+   Usuario: admin@example.com
+   Contraseña  test12345
 
 6) Instalar Extensión SQLite en VSC para ver BD
    O ver  DB Bowser 
