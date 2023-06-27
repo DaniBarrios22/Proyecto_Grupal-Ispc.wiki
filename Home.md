@@ -34,3 +34,4 @@ PÁGINA WEB https://capacit.great-site.net/html/
 PORTFOLIO GRUPAL (2do cuatrimestre 2022) https://portafoliogrupal.great-site.net/
 
 ## capacIT.com (Primer cuatrimestre 2023, ISPC)
+Video demo del proyecto: https://youtu.be/s_2U2FvuVes
