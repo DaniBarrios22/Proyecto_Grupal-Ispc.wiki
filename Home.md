@@ -32,3 +32,5 @@ VIDEO DE PRESENTACIÓN Video presentación del grupo: https://youtu.be/iT5mAPhwe
 PÁGINA WEB https://capacit.great-site.net/html/
 
 PORTFOLIO GRUPAL (2do cuatrimestre 2022) https://portafoliogrupal.great-site.net/
+
+## capacIT.com (Primer cuatrimestre 2023, ISPC)
