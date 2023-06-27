@@ -43,3 +43,5 @@ ABM de Django
 * Completo Wiki 
 * Completo documentación IEEE
 * Participé de las reuniones junto con el equipo de backend y también con todo el grupo
+* Realizo video de demostración.
+* Completo puntos faltantes de otros sprint.
