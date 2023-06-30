@@ -14,12 +14,12 @@ git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
  
 
 * Para prueba de pago: 
-Datos de la tarjeta fake que se generó para probar el funcionamiento
+  Datos de la tarjeta fake que se generó para probar el funcionamiento
 
-Card Type: Visa
-Card Number: 4032035573581451
-Expiration Date: 09/2028
-CVV: 952
+ - Card Type: Visa
+ - Card Number: 4032035573581451
+ - Expiration Date: 09/2028
+ - CVV: 952
 
 
 
