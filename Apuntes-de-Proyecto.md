@@ -12,6 +12,17 @@ git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 4) Abrir http://localhost:4200/
 
 
+* Para prueba de pago: 
+Datos de la tarjeta fake que genere para probar el funcionamiento
+
+Card Type: Visa
+Card Number: 4032035573581451
+Expiration Date: 09/2028
+CVV: 952
+
+
+
+
        BACK-END
 1) Crear entorno virtual venv en carpeta de Proyecto, C:\...\Proyecto_Grupal-Ispc
 
