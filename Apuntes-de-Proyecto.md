@@ -11,9 +11,10 @@ git clone  https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc.git
 
 4) Abrir http://localhost:4200/
 
+ 
 
 * Para prueba de pago: 
-Datos de la tarjeta fake que genere para probar el funcionamiento
+Datos de la tarjeta fake que se generó para probar el funcionamiento
 
 Card Type: Visa
 Card Number: 4032035573581451
